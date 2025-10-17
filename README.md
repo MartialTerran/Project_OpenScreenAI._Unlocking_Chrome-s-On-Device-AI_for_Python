@@ -1,17 +1,6 @@
 # Project_OpenScreenAI._Unlocking_Chrome-s-On-Device-AI_for_Python
 This repository is dedicated to the reverse-engineering and implementation of a Python interface for Google Chrome's internal **Screen AI library**. Our goal is to enable Python scripts to directly access and utilize the powerful on-device models Chrome uses for OCR and main content extraction.
 ---
-Of course. Here is a README.md file designed for a new GitHub repository that summarizes your discoveries and invites collaboration on this reverse-engineering project.
-
-code
-Markdown
-download
-content_copy
-expand_less
-# Project OpenScreenAI: Unlocking Chrome's On-Device AI for Python
-
-This repository is dedicated to the reverse-engineering and implementation of a Python interface for Google Chrome's internal **Screen AI library**. Our goal is to enable Python scripts to directly access and utilize the powerful on-device models Chrome uses for OCR and main content extraction, all without network requests and with complete privacy.
-
 ## The Discovery: A Powerful On-Device AI
 
 Within Chrome's user data directory (`%LOCALAPPDATA%\Google\Chrome\User Data\screen_ai\`), a powerful, private AI library exists. According to its own `README.md` file:
